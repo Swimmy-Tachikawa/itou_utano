@@ -6,4 +6,8 @@ Minecraftのチャットに"Flying high!"と表示するプログラムを作っ
 from mcpi.minecraft import Minecraft
 
 mc = Minecraft.create()
+pos=mc.player.getTilePos()
 
+block_id=mc.getBlock(pos.x,pos.y,pos.z)
+if pos.y>=20 and block_id==0:
+    mc.postToChat("Flying high!")
