@@ -3,7 +3,13 @@
 引数にはシェルから入力した文字を渡すようにしてください。
 """
 def global_greet(kuni):
-    if kuni=="日本"：
-print("こんにちは")
-    if kuni=="アメリカ"：
-print("Hello")
+    if kuni=="日本":
+        print("こんにちは")
+    if kuni=="アメリカ":
+        print("Hello")
+    if kuni=="フランス":
+        print("Bonjour")
+    if kuni=="ドイツ":
+        print("Guten Tag")
+
+global_greet(input("国の名前を書いてください"))

@@ -6,3 +6,14 @@
 真夏日　　　・・・最高気温が30°C以上の日
 猛暑日　　　・・・最高気温が35°C以上の日
 """
+
+
+kion=int(input("数字を入力してください"))
+if kion<25:
+    print("夏日ではない")
+elif kion>=25 and kion<30:
+    print("夏日")
+elif kion>=30 and kion<35:
+    print("真夏日")
+elif kion>=35:
+    print("猛暑日")
